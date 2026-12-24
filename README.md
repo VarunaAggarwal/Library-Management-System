@@ -74,7 +74,8 @@ The application creates the SQLite database and required tables when it runs for
 ## Project Files
 
 - `library_system.py` – Main Python application.
-- `library.db` – SQLite database containing library records.
+- `library.db` – SQLite database containing the library tables and existing records.
+- `README.md` – Project documentation and setup instructions.
 
 ## Author
 
