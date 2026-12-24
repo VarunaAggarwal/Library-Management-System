@@ -68,8 +68,7 @@ The `issued_books` table connects books and members through their IDs.
 ```bash
 python3 library_system.py
 ```
-
-The application creates the SQLite database and required tables when it runs for the first time.
+The repository includes library.db with the existing project records. If you delete this database file, the application will recreate the database and required tables when run again.
 
 ## Project Files
 
